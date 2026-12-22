@@ -1,0 +1,4 @@
+selenium==4.55.0
+pytest==9.2.0
+eyes-selenium==6.9.3
+python-dotenv==1.2.4
